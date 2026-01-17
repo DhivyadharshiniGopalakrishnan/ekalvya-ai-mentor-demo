@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EKALVYA – AI Career Mentor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>EKALVYA</h1>
+  <p class="subtitle">AI-Powered Personalized Career Mentor</p>
+
+  <!-- ================= LOGIN PAGE ================= -->
+  <div id="loginPage" class="page">
+    <div class="card">
+      <h2>Login</h2>
+      <p>Enter your email to continue</p>
+      <input id="loginEmail" placeholder="Email">
+      <br><br>
+      <button onclick="login()">Continue</button>
+    </div>
+  </div>
+
+  <!-- ================= ONBOARDING PAGE ================= -->
+  <div id="onboardingPage" class="page">
+    <div class="card">
+      <h2>Create Profile</h2>
+      <input id="name" placeholder="Full Name">
+      <input id="email" placeholder="Email">
+      <br><br>
+      <button onclick="createProfile()">Create Profile</button>
+      <p id="studentId" class="info"></p>
+    </div>
+  </div>
+
+  <!-- ================= READINESS PAGE ================= -->
+  <div id="readinessPage" class="page">
+    <div class="card">
+      <h2>Career Readiness</h2>
+      <button onclick="checkReadiness()">Check Readiness</button>
+      <pre id="readiness"></pre>
+      <button onclick="showPage('roadmapPage')">Next → Roadmap</button>
+    </div>
+  </div>
+
+  <!-- ================= ROADMAP PAGE ================= -->
+  <div id="roadmapPage" class="page">
+    <div class="card">
+      <h2>Personalized Roadmap</h2>
+      <button onclick="getRoadmap()">Generate Roadmap</button>
+      <pre id="roadmap"></pre>
+      <button onclick="showPage('resourcesPage')">Next → Resources</button>
+    </div>
+  </div>
+
+  <!-- ================= RESOURCES PAGE ================= -->
+  <div id="resourcesPage" class="page">
+    <div class="card">
+      <h2>Learning Resources</h2>
+      <button onclick="getResources()">Show Resources</button>
+      <pre id="resources"></pre>
+      <button onclick="showPage('progressPage')">Next → Progress</button>
+    </div>
+  </div>
+
+  <!-- ================= PROGRESS PAGE ================= -->
+  <div id="progressPage" class="page">
+    <div class="card">
+      <h2>Progress & Motivation</h2>
+
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+
+      <button onclick="updateProgress()">Update Progress</button>
+      <pre id="progress"></pre>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
